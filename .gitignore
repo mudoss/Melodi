@@ -1,0 +1,13 @@
+*.pyc
+*.spec
+*.zip
+.spotdl/
+.spotify_cache
+.venv/
+__pycache__/
+build/
+data/
+dist/
+downloads/
+.env
+.env.local
