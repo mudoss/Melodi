@@ -11,6 +11,10 @@ API key or subscription.
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+## Screenshot
+
+![Melodi](screenshot.png)
+
 ## Features
 
 - Reads **playlist, album and single track** links (including `spotify.link` short links).
