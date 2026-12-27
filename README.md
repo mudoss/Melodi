@@ -1,5 +1,7 @@
 # Melodi
 
+![Screenshot](screenshot.png)
+
 Melodi is a desktop Spotify playlist and track downloader for Windows.
 
 ## What It Is Used For
