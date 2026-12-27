@@ -1,6 +1,6 @@
 # Melodi
 
-![Screenshot](screenshot.png)
+![Preview](screenshot.png)
 
 Melodi is a desktop Spotify playlist and track downloader for Windows.
 
@@ -14,6 +14,12 @@ Melodi is a desktop application designed to easily download Spotify playlists, a
 - **🎵 Spotify Integration**: Download tracks, albums, and playlists via links.
 - **📁 Local Storage**: Organizes downloaded audio files cleanly.
 - **🌙 Clean UI**: Simple and intuitive downloader interface.
+
+---
+
+## Screenshots / Previews
+
+![Preview](screenshot.png)
 
 ---
 
