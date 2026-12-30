@@ -1,54 +1,54 @@
 # Melodi
 
-Melodi, Windows için Spotify çalma listesi, albüm ve şarkı indiricidir.
+Melodi is a desktop Spotify playlist and track downloader for Windows.
 
-## Ne İşe Yarar
-Melodi; Spotify bağlantılarındaki şarkıları, albümleri ve çalma listelerini bilgisayarınıza indirip çevrimdışı dinlemenizi sağlar.
-
----
-
-## Program Özellikleri
-
-- **🎵 Spotify bağlantıları**: şarkı, albüm ve çalma listelerini bağlantıyla indirin.
-- **📁 Düzenli klasör**: indirilen ses dosyaları temiz bir düzende saklanır.
-- **🌙 Sade arayüz**: basit ve anlaşılır indirme ekranı.
-- **🎧 Kalite seçimi**: MP3 320 veya 192 kbps, M4A 256 kbps, FLAC ya da OPUS 160 kbps.
-- **✅ Şarkı seçimi**: **Analiz Et**'ten sonra liste çıkar, yalnızca istediğiniz şarkıları işaretleyip indirin; indirmeyi duraklatabilir ya da iptal edebilirsiniz.
-- **📂 Kayıt klasörü**: çıktı klasörünü siz seçin — varsayılan olarak D: sürücüsü varsa `D:\Müzik`, yoksa Müzik klasörünüz.
-- **🔔 Bittiğinde bildirim**: indirme bitince Windows bildirimi gösterilir; daha önce indirilmiş şarkılar atlanır.
-- **🌐 Türkçe ve İngilizce**, sistem temanızı ve vurgu renginizi izleyen Windows 10 / 11 stili.
-- **🔄 Kendi güncellemeleri**: yt-dlp, spotdl, ffmpeg ve Deno programın içinde kendini günceller (programın kendisi yeni exe indirilerek güncellenir).
+## What It Is Used For
+Melodi is a desktop application designed to easily download Spotify playlists, albums, and tracks directly to your local storage for offline listening.
 
 ---
 
-## Ekran Görüntüleri
+## Program Features
 
-![Önizleme](screenshot.png)
-
----
-
-## Nasıl Kullanılır
-
-1. Melodi'yi başlatın.
-2. Spotify şarkı, albüm ya da çalma listesi bağlantınızı yapıştırın.
-3. **Analiz Et**'e basın ve istediğiniz şarkıları işaretleyin.
-4. İndir'e basın, müzik dosyaları bilgisayarınıza kaydedilir.
-
----
-
-## İndirme ve Kurulum
-
-1. [Releases](https://github.com/mudoss/Melodi/releases) sayfasından `Melodi.exe` indirip çalıştırın — tek dosya, kurulum yok.
-2. İnternet bağlantısı gerekir; indirme araçları kendiliğinden indirilir.
-3. 64 bit Windows 10 veya 11 gerekir. Ayarlar programın yanındaki `data` klasöründe (`data\config.json`) tutulur.
+- **🎵 Spotify Integration**: Download tracks, albums, and playlists via links.
+- **📁 Local Storage**: Organizes downloaded audio files cleanly.
+- **🌙 Clean UI**: Simple and intuitive downloader interface.
+- **🎧 Quality choice**: MP3 320 kbps or 192 kbps, M4A 256 kbps, FLAC or OPUS 160 kbps.
+- **✅ Pick your songs**: after **Analiz Et** the playlist is listed, tick only the tracks you want, then download; downloads can be paused and cancelled.
+- **📂 Your folder**: choose the output folder — by default `D:\Müzik` when a D: drive exists, otherwise your Music folder.
+- **🔔 Notification when done**: a Windows notification tells you when the download finished; songs already downloaded are skipped.
+- **🌐 Turkish & English**, Windows 10 / 11 style that follows your system theme and accent colour.
+- **🔄 Built-in updates**: yt-dlp, spotdl, ffmpeg and Deno update themselves inside the app (the app itself is updated by downloading a new exe).
 
 ---
 
-## Lisans
+## Screenshots / Previews
 
-Melodi **PolyForm Noncommercial License 1.0.0** ile lisanslıdır — bkz. [LICENSE](LICENSE) veya <https://polyformproject.org/licenses/noncommercial/1.0.0>.
+![Preview](screenshot.png)
 
-- **İzin verilen:** kişisel ve diğer ticari olmayan kullanım (inceleme, hobi projeleri, özel eğlence, araştırma, ticari olmayan kuruluşlar).
-- **Yasak:** ticari kullanım, ticari dağıtım ve programın satılması.
+---
 
-Copyright (c) 2026 mudoss. Ticari lisans için yazarla iletişime geçin.
+## How to Use
+
+1. Launch Melodi.
+2. Paste your Spotify track, album, or playlist link.
+3. Click **Analiz Et** and tick the songs you want.
+4. Click download to save the music files to your computer.
+
+---
+
+## Download & Install
+
+1. Download `Melodi.exe` from the [Releases](https://github.com/mudoss/Melodi/releases) page and run it — a single file, nothing to install.
+2. An internet connection is required; the download tools are fetched automatically.
+3. Requires 64-bit Windows 10 or 11. Settings are kept in the `data` folder next to the program (`data\config.json`).
+
+---
+
+## License
+
+Melodi is licensed under the **PolyForm Noncommercial License 1.0.0** — see [LICENSE](LICENSE) or <https://polyformproject.org/licenses/noncommercial/1.0.0>.
+
+- **Allowed:** personal and other non-commercial use (study, hobby projects, private entertainment, research, non-commercial organizations).
+- **Not allowed:** commercial use, commercial distribution, or selling the software.
+
+Copyright (c) 2026 mudoss. For commercial licensing, contact the author.
